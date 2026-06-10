@@ -1,4 +1,4 @@
-from typing import Optional, List
+from typing import List, Optional
 
 
 # ===== Singly Linked List =====
@@ -28,6 +28,7 @@ class DoublyLinkedList:
 
 
 # ===== FUNCTIONS =====
+
 
 def build_sll_from_list(values: List[int]) -> SinglyLinkedList:
     sll = SinglyLinkedList()

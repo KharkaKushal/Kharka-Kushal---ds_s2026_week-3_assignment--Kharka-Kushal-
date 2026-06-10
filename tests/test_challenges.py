@@ -1,7 +1,7 @@
-import sys
 import os
+import sys
 
-sys.path.append(os.path.abspath(os.path.join(os.path.dirname(__file__), '..')))
+sys.path.append(os.path.abspath(os.path.join(os.path.dirname(__file__), "..")))
 
 
 from src.challenges import (
@@ -25,6 +25,7 @@ def build_dll(values: list[int]) -> DoublyLinkedList:
         if dll.head is None:
             dll.head = node
         else:
+            assert previous is not None
             previous.next = node
         previous = node
 
